@@ -1,0 +1,15 @@
+#map {
+  height: 90vh;
+  width: 100%;
+}
+
+#timeline {
+  width: 300px;
+  margin: 10px auto;
+  font-family: sans-serif;
+}
+
+.leaflet-marker-icon div {
+  text-align: center;
+  line-height: 30px;
+}

@@ -1,0 +1,365 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disneyland Park",
+        "type": "Theme Park",
+        "opened": "1955-07-17",
+        "closed": null,
+        "description": "Original Disney theme park, opened 1955"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.9190,
+          33.8121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disney California Adventure Park",
+        "type": "Theme Park",
+        "opened": "2001-02-08",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.9189,
+          33.8084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Walt Disney World - Magic Kingdom",
+        "type": "Theme Park",
+        "opened": "1971-10-01",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5812,
+          28.4177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "EPCOT",
+        "type": "Theme Park",
+        "opened": "1982-10-01",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5494,
+          28.3747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disney's Hollywood Studios",
+        "type": "Theme Park",
+        "opened": "1989-05-01",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5600,
+          28.3570
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disney's Animal Kingdom",
+        "type": "Theme Park",
+        "opened": "1998-04-22",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5908,
+          28.3558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tokyo Disneyland",
+        "type": "Theme Park",
+        "opened": "1983-04-15",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.8804,
+          35.6329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tokyo DisneySea",
+        "type": "Theme Park",
+        "opened": "2001-09-04",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.8828,
+          35.6275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disneyland Park (Paris)",
+        "type": "Theme Park",
+        "opened": "1992-04-12",
+        "closed": null,
+        "description": "The original Disneyland park in Paris, featuring Sleeping Beauty Castle and classic attractions."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7789121943243758,
+         48.87117703863838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Walt Disney Studios Park",
+        "type": "Theme Park",
+        "opened": "2002-03-16",
+        "closed": null,
+        "description": "A movie-themed park adjacent to Disneyland Park Paris, focusing on behind-the-scenes film and animation."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2.7799184816324227,
+          48.86790439240655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hong Kong Disneyland Resort",
+        "type": "Theme Park",
+        "opened": "2005-09-12",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          114.0411,
+          22.3129
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shanghai Disneyland Resort",
+        "type": "Theme Park",
+        "opened": "2016-06-16",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.6573,
+          31.1439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disney's River Country",
+        "type": "Theme Park",
+        "opened": "1976-06-20",
+        "closed": "2001-11-02",
+        "description": "First water park at Walt Disney World, closed in 2001"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5775,
+          28.3753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Walt Disney Studios (Burbank, CA)",
+        "type": "Corporate HQ",
+        "opened": "1939-10-16",
+        "closed": null,
+        "description": "Original corporate headquarters and studio"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3264,
+          34.1485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disney Cruise Line Terminal (Port Canaveral)",
+        "type": "Cruise Port",
+        "opened": "1998-07-30",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.5925,
+          28.4050
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disney's Contemporary Resort",
+        "type": "Resort",
+        "opened": "1971-10-01",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5767,
+          28.4182
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disney's Polynesian Village Resort",
+        "type": "Resort",
+        "opened": "1971-10-01",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.5771,
+          28.4174
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Walt Disney Imagineering",
+        "type": "Research",
+        "opened": "1952-01-01",
+        "closed": null,
+        "description": "Creative and design arm of Disney"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3264,
+          34.1485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Walt Disney Family Museum",
+        "type": "Museum",
+        "opened": "2009-10-01",
+        "closed": null,
+        "description": "Museum in San Francisco dedicated to Walt Disney"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.4482,
+          37.8007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disneyland Railroad Station",
+        "type": "Historical Site",
+        "opened": "1955-07-17",
+        "closed": null,
+        "description": "Historic railroad station inside Disneyland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.91896653406482,
+          33.80996163796953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disney Regional Office - New York",
+        "type": "Regional Office",
+        "opened": "1980-01-01",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0060,
+          40.7128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Disney Regional Office - London",
+        "type": "Regional Office",
+        "opened": "1995-01-01",
+        "closed": null
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -0.1276,
+          51.5074
+        ]
+      }
+    }
+  ]
+}
